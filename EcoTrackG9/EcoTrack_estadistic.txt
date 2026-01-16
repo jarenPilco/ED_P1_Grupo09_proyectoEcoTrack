@@ -1,0 +1,55 @@
+=========================================
+   REPORTE DE OPERACIONES LOGÍSTICAS
+=========================================
+
+[>] ESTADO DE PLANTA
+   • Carga en Inventario:   5 unidades
+   • En Procesamiento:      4 unidades
+   • Flota Disponible:      0 vehículos
+
+-----------------------------------------
+[>] DESGLOSE POR CATEGORÍA
+   • ORGANICO     |  3 und. |   97,5 kg
+   • VIDRIO       |  1 und. |   29,0 kg
+   • PAPEL        |  1 und. |   17,0 kg
+
+-----------------------------------------
+[>] ANÁLISIS DE EFICIENCIA (UTILIDAD)
+
+   [CENTRO]
+     - Pendiente:      49,5 kg
+     - Recolectado:     0,0 kg
+     -> BALANCE:      -49,5 (DOWN)
+
+   [NORTE]
+     - Pendiente:      17,0 kg
+     - Recolectado:     0,0 kg
+     -> BALANCE:      -17,0 (DOWN)
+
+   [SUR]
+     - Pendiente:       0,0 kg
+     - Recolectado:     0,0 kg
+     -> BALANCE:        0,0 (UP)
+
+   [NORESTE]
+     - Pendiente:      55,0 kg
+     - Recolectado:     0,0 kg
+     -> BALANCE:      -55,0 (DOWN)
+
+   [NOROESTE]
+     - Pendiente:      22,0 kg
+     - Recolectado:     0,0 kg
+     -> BALANCE:      -22,0 (DOWN)
+
+   [INDUSTRIAL]
+     - Pendiente:       0,0 kg
+     - Recolectado:     0,0 kg
+     -> BALANCE:        0,0 (UP)
+
+   [RESIDENCIAL]
+     - Pendiente:       0,0 kg
+     - Recolectado:     0,0 kg
+     -> BALANCE:        0,0 (UP)
+
+=========================================
+Generado: 09:00:48
